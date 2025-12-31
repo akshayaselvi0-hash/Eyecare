@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Akshaya Eye Care offers comprehensive eye care services including cataract surgery, pediatric care, and laser treatments.">
+  <title>Akshaya Eye Care</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="100" tabindex="0">
+
+<!-- NAVBAR -->
+<!-- NAVBAR -->
+<nav id="mainNav" class="navbar navbar-expand-lg sticky-top shadow-sm">
+  <div class="container">
+    <!-- Brand with Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+    <img src="Images/eye1.png" alt="Akshaya Eye Care Logo" class="logo me-2">
+    <span>Akshaya Eye Care</span>
+    </a>
+
+    <!-- Toggler for mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCollapse">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar links -->
+    <div class="collapse navbar-collapse" id="navCollapse">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#doctors">Doctors</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-2">
+          <button class="btn btn-light" data-bs-toggle="modal" data-bs-target="#appointmentModal">Book Appointment</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+<!-- HERO -->
+<header id="home" class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 text-dark">
+        <div class="hero-card">
+          <h1 class="display-6 fw-bold">Welcome to <span style="color:var(--brand)">Akshaya Eye Care</span></h1>
+          <p class="lead">Comprehensive eye care — from routine checkups to advanced surgery.</p>
+          <a class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#appointmentModal">Book Appointment</a>
+        </div>
+      </div>
+      <div class="col-lg-6 d-none d-lg-block">
+        <div class="card p-3 shadow-sm floaty" style="border-radius:18px;">
+          <img src="Images\eyecare.jpg" alt="Eye image" class="img-fluid rounded">  
+
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6 reveal">
+        <h2>About Akshaya Eye Care</h2>
+        <p class="text-muted">At Akshaya Eye Care, we are dedicated to providing comprehensive eye health services for patients of all ages. Our experienced team of ophthalmologists and specialists combines advanced technology with personalized care to ensure the best possible outcomes. From routine eye exams to complex surgeries, your vision is our priority.</p>
+      </div>
+      <div class="col-md-6 reveal">
+        <img src="Images\about.webp" class="img-fluid rounded shadow">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-5 bg-light">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h3>Our Services</h3>
+      <div class="input-group w-50 d-none d-md-flex">
+        <input class="form-control" id="serviceSearch" placeholder="Search services...">
+        <button class="btn btn-outline-secondary" id="clearSearch">Clear</button>
+      </div>
+    </div>
+
+    <div class="row g-4" id="serviceList">
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="card service-card p-3 h-100">
+          <div class="d-flex gap-3">
+            <div class="service-icon">👁️</div>
+            <div>
+              <h5>Comprehensive Eye Exams</h5>
+              <p class="text-muted">Digital eye checkups</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="card service-card p-3 h-100">
+          <div class="d-flex gap-3">
+            <div class="service-icon">🔬</div>
+            <div>
+              <h5>Cataract Surgery</h5>
+              <p class="text-muted">Modern phaco surgery</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="card service-card p-3 h-100">
+          <div class="d-flex gap-3">
+            <div class="service-icon">🧒</div>
+            <div>
+              <h5>Pediatric Eye Care</h5>
+              <p class="text-muted">Child vision care</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section id="doctors" class="py-5">
+  <div class="container">
+    <h3 class="mb-4">Our Doctors</h3>
+    <div class="row g-4">
+
+      <!-- Doctor 1 -->
+      <div class="col-md-4 reveal">
+        <div class="doctor-card p-3">
+          <div class="d-flex gap-3">
+            <img class="avatar" src="Images\anusha.webp">
+            <div>
+              <h5>Dr. N.Anusha</h5>
+              <p class="text-muted small">Ophthalmologist</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Doctor 2 -->
+      <div class="col-md-4 reveal">
+        <div class="doctor-card p-3">
+          <div class="d-flex gap-3">
+            <img class="avatar" src="Images\ashwini.webp">
+            <div>
+              <h5>Dr. S.Ashwini</h5>
+              <p class="text-muted small">Pediatric Specialist</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Doctor 3 -->
+      <div class="col-md-4 reveal">
+        <div class="doctor-card p-3">
+          <div class="d-flex gap-3">
+            <img class="avatar" src="Images\divya menon.webp">
+            <div>
+              <h5>Dr. K.Divya Menon</h5>
+              <p class="text-muted small">Retina Surgeon</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Doctor 4 -->
+      <div class="col-md-4 reveal">
+        <div class="doctor-card p-3">
+          <div class="d-flex gap-3">
+            <img class="avatar" src="Images\sameer kaushal.jpg">
+            <div>
+              <h5>Dr.T.Sameer Kaushal</h5>
+              <p class="text-muted small">Eye Care Specialist</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Doctor 5 -->
+      <div class="col-md-4 reveal">
+        <div class="doctor-card p-3">
+          <div class="d-flex gap-3">
+            <img class="avatar" src="Images\sanjeeva kumar desai.jpg">
+            <div>
+              <h5>Dr.R.Sanjeeva Kumar Desai</h5>
+              <p class="text-muted small">Cornea Specialist</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Doctor 6 -->
+      <div class="col-md-4 reveal">
+        <div class="doctor-card p-3">
+          <div class="d-flex gap-3">
+            <img class="avatar" src="Images\siddhi.png">
+            <div>
+              <h5>Dr.R.Siddhi</h5>
+              <p class="text-muted small">Glaucoma Consultant</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div> <!-- END ROW -->
+  </div> <!-- END CONTAINER -->
+</section> <!-- END DOCTORS SECTION -->
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="py-5 bg-light">
+  <div class="container">
+    <h3>What our patients say</h3>
+    <div class="card p-4">
+      <p class="mb-0 text-muted">“Excellent treatment and friendly staff!”</p>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog" class="py-5">
+  <div class="container">
+    <h3>From Our Blog</h3>
+    <div class="row g-4">
+
+      <div class="col-md-4 reveal">
+        <div class="card">
+          <img src="Images\pediatric.jpg" class="card-img-top bli">
+          <div class="card-body">
+            <h5>Protect Your Eyes</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 reveal">
+        <div class="card">
+          <img src="Images\retina.jpg" class="card-img-top bli">
+          <div class="card-body">
+            <h5>Understanding Cataract</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 reveal">
+        <div class="card">
+          <img src="Images\contact lens.jpg" class="card-img-top bli">
+          <div class="card-body">
+            <h5>Choosing Contact Lenses</h5>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <h3>Contact Us</h3>
+    <form class="needs-validation" novalidate>
+      <input class="form-control mb-2" placeholder="Your name" required>
+      <input class="form-control mb-2" placeholder="Email" required>
+      <textarea class="form-control mb-3" placeholder="Message" required></textarea>
+      <button class="btn btn-primary">Send</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-white border-top py-3 text-center small text-muted">
+  © Akshaya Eye Care – All rights reserved
+</footer>
+
+<!-- APPOINTMENT MODAL -->
+<div class="modal fade" id="appointmentModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5>Book Appointment</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form class="needs-validation" novalidate>
+          <input class="form-control mb-2" placeholder="Full name" required>
+          <input class="form-control mb-2" placeholder="Phone number" required pattern="[0-9]{10}">
+          <select class="form-select mb-2">
+            <option>Dr. Ramesh</option>
+            <option>Dr. Priya</option>
+            <option>Dr. Anand</option>
+          </select>
+          <button class="btn btn-primary w-100">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// Scroll reveal
+const revealElements = document.querySelectorAll('.reveal');
+function revealOnScroll() {
+  revealElements.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 50) {
+      el.classList.add('visible');
+    }
+  });
+}
+window.addEventListener('scroll', revealOnScroll);
+revealOnScroll();
+
+// Search services
+const search = document.getElementById('serviceSearch');
+const list = document.querySelectorAll('#serviceList .col-md-6, #serviceList .col-lg-4');
+document.getElementById('clearSearch').onclick = () => { search.value=''; filter() };
+search.onkeyup = filter;
+
+function filter() {
+  const text = search.value.toLowerCase();
+  list.forEach(card => {
+    card.style.display = card.innerText.toLowerCase().includes(text) ? '' : 'none';
+  });
+}
+
+// Form validation
+(() => {
+  'use strict';
+  const forms = document.querySelectorAll('.needs-validation');
+  forms.forEach(form => {
+    form.addEventListener('submit', e => {
+      if (!form.checkValidity()) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+      form.classList.add('was-validated');
+    }, false);
+  });
+})();
+
+window.addEventListener('scroll', () => {
+  const sections = document.querySelectorAll('section');
+  const scrollPos = window.scrollY + 100;
+  sections.forEach(section => {
+    const navLink = document.querySelector(`.nav-link[href="#${section.id}"]`);
+    if (section.offsetTop <= scrollPos && (section.offsetTop + section.offsetHeight) > scrollPos) {
+      navLink.classList.add('active');
+    } else {
+      navLink.classList.remove('active');
+    }
+  });
+});
+
+</script>
+
+</body>
+</html>

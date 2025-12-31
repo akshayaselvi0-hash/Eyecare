@@ -1,0 +1,222 @@
+/* GLOBAL COLOR VARIABLES */
+:root {
+    --brand: #0077ff;       /* your main brand color */
+    --brand-dark: #0056c7;
+    --nav-text: #222;
+    --nav-hover: #0077ff;
+}
+
+/* NAVBAR STYLE */
+/* Navbar background color */
+#mainNav {
+    background-color: #005bbb; /* Change to your preferred color */
+    padding: 12px 0;
+}
+
+/* Logo image */
+#mainNav .navbar-brand .logo {
+    height: 40px;
+    width: 40px;
+    object-fit: contain;
+}
+
+/* Brand text */
+#mainNav .navbar-brand span {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+/* Navbar links */
+#mainNav .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    padding: 10px 16px;
+}
+
+/* Hover effect for links */
+#mainNav .nav-link:hover {
+    color: #00e3ff !important;
+}
+
+/* Book Appointment button */
+#mainNav .btn-light {
+    background: #ffffff;
+    color: #005bbb;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+#mainNav .btn-light:hover {
+    background: #00e3ff;
+    color: #000;
+}
+
+/* Mobile toggler */
+.navbar-toggler {
+    border: none;
+    background-color: #ffffff;
+}
+
+
+/* HOVER COLOR */
+#mainNav .nav-link:hover {
+    color: var(--nav-hover) !important;
+}
+
+/* UNDERLINE ANIMATION */
+#mainNav .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 4px;
+    width: 0%;
+    height: 2px;
+    background: var(--nav-hover);
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+#mainNav .nav-link:hover::after,
+#mainNav .nav-link.active::after {
+    width: 100%;
+}
+
+/* ACTIVE LINK COLOR */
+#mainNav .nav-link.active {
+    color: var(--brand) !important;
+}
+
+/* BUTTON */
+#mainNav .btn-primary {
+    background: var(--brand);
+    border-color: var(--brand);
+    border-radius: 30px;
+    padding: 6px 20px;
+    transition: 0.3s;
+}
+
+#mainNav .btn-primary:hover {
+    background: var(--brand-dark);
+    border-color: var(--brand-dark);
+}
+
+/* SCROLL REVEAL ANIMATION */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* FLOATY IMAGE ANIMATION */
+@keyframes floaty {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+.floaty {
+    animation: floaty 4s ease-in-out infinite;
+}
+
+/* DOCTOR AVATAR */
+.avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* SERVICE CARD HOVER */
+.service-card {
+    transition: transform .3s, box-shadow .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.doctor-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+/* Navbar background and text colors */
+#mainNav {
+    background-color: #005bbb; /* Change to your preferred color */
+    padding: 12px 0;
+    transition: 0.3s;
+}
+
+/* Navbar brand */
+#mainNav .navbar-brand {
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+/* Navbar links */
+#mainNav .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    padding: 10px 16px;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* Hover effect for links */
+#mainNav .nav-link:hover {
+    color: #00e3ff !important;
+}
+
+/* Active link underline */
+#mainNav .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 4px;
+    width: 0%;
+    height: 2px;
+    background: #00e3ff;
+    transition: 0.3s;
+}
+
+#mainNav .nav-link:hover::after,
+#mainNav .nav-link.active::after {
+    width: 100%;
+}
+
+/* Book Appointment button */
+#mainNav .btn-light {
+    background: #ffffff;
+    color: #005bbb;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+#mainNav .btn-light:hover {
+    background: #00e3ff;
+    color: #000;
+}
+
+/* Mobile toggler */
+.navbar-toggler {
+    border: none;
+    background-color: #ffffff;
+}
+
+.logo {
+  height: 40px;
+  width: auto;
+}
+
+.bli
+{
+    height: 250px;
+    width: 354px;
+}
